@@ -1,0 +1,23 @@
+@'
+# Secrets - JANGAN COMMIT
+.env
+.env.local
+*.env.local
+
+# Vercel cache
+.vercel/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Audio & runtime
+*.mp3
+processed_orders.txt
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Out-File -Encoding utf8 E:\belajar\projek\qris-speaker-midtrans\.gitignore

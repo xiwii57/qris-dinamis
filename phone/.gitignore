@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+*.mp3
+processed_orders.txt
+.env
